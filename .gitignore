@@ -1,0 +1,5 @@
+# Веса и демонстрационные фотографии ноутбук скачивает с Google Drive.
+*.pt
+demo_photos/
+
+.ipynb_checkpoints/
