@@ -1,3 +1,4 @@
+![EcoTrack](EcoTrack_cover.png)
 # EcoTrack
 
 Учебный прототип: по фотографии следа лапы или копыта предлагает вид животного. Модель `footprint_yolo` используется готовой, без обучения. Подробности задачи и модели — в [project_description.md](project_description.md).
